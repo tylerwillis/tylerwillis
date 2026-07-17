@@ -1,3 +1,4 @@
+<!-- GitHub profile README -->
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile-card-mobile-dark.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile-card-mobile-light.svg">
